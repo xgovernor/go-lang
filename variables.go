@@ -22,4 +22,9 @@ func main() {
 	// Shorthand for defining value and type at once.
 	f := "short"
 	fmt.Println(f)
+
+	// Constant variable
+	const PI = 3.1415
+	fmt.Println(PI)
+
 }
